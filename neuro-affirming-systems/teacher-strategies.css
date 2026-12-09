@@ -1,0 +1,48 @@
+/* Teacher Strategies: an extension of the existing Neuro-Affirming Systems page. */
+.teacher-strategies { padding: 28px 5vw 84px; scroll-margin-top: 100px; }
+.strategies-heading { max-width: 800px; margin: 0 auto 38px; text-align: center; }
+.strategies-heading h2 { margin: 8px 0 18px; color: var(--navy); font-family: Georgia, serif; font-size: clamp(2.1rem, 4vw, 3rem); }
+.strategies-heading > p:last-child { font-size: 1.1rem; line-height: 1.7; color: var(--gray, #4d5260); }
+.teacher-strategy-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 22px; align-items: stretch; }
+.strategy-card { min-height: 590px; height: 100%; background: var(--navy); color: var(--navy); border: 3px solid var(--navy); border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(8,35,63,.06); transition: transform .18s ease, box-shadow .18s ease; }
+.strategy-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(8,35,63,.13); }
+.strategy-card-link { height: 100%; display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.strategy-card-link:focus-visible { outline: 3px solid var(--pink); outline-offset: -4px; }
+.strategy-image { height: 260px; padding: 12px; background: var(--navy-dark); border-bottom: 3px solid var(--pink); display: grid; place-items: center; }
+.strategy-image img { display: block; width: 100%; height: 100%; max-height: 236px; object-fit: contain; }
+.strategy-card-copy { display: flex; flex-direction: column; flex: 1; padding: 23px 20px; background: var(--cream); }
+.strategy-kicker { margin: 0 0 10px; color: #984365; font-size: .875rem; font-weight: 800; letter-spacing: .055em; text-transform: uppercase; }
+.strategy-card h3 { margin: 0 0 14px; color: var(--navy); font-family: Georgia, serif; font-size: 1.32rem; line-height: 1.24; }
+.strategy-card-copy .strategy-kicker { color: #984365; }
+.strategy-card-copy > p:not(.strategy-kicker) { margin: 0 0 18px; font-size: 1rem; line-height: 1.6; color: var(--navy); }
+.strategy-card-copy > p.strategy-hashtag { color: #984365; font-weight: 800; font-size: .875rem; overflow-wrap: anywhere; }
+.strategy-resource-tag { display: block; margin: 0 0 14px; font-size: .875rem; font-weight: 700; color: var(--navy); }
+.strategy-read { display: block; margin-top: auto; padding-top: 8px; color: #984365; font-weight: 800; font-size: 1rem; text-decoration: underline; text-underline-offset: 4px; }
+.strategy-weekly-note { max-width: 1280px; margin: 32px auto 0; padding: 24px; border-radius: 14px; border-left: 5px solid var(--pink); background: #efe7ec; color: var(--navy); }
+.strategy-weekly-note strong { font-size: 1.2rem; }
+.strategy-weekly-note p { margin: 10px 0 0; font-size: 1rem; line-height: 1.6; }
+.strategy-detail-shell { width: min(1200px,90vw); margin: 0 auto; padding: 30px 0 75px; }
+.strategy-breadcrumb { font-size: 1rem; line-height: 1.6; margin: 0 0 34px; }
+.strategy-breadcrumb a, .strategy-post-text a, .strategy-resources a, .strategy-pagination a { color: #984365; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.strategy-detail-header { max-width: 960px; margin-bottom: 42px; }
+.strategy-detail-header h1 { margin: 8px 0 20px; font-family: Georgia, serif; color: var(--navy); font-size: clamp(2.2rem,4.4vw,3.8rem); line-height: 1.12; }
+.strategy-deck { font-size: 1.2rem; line-height: 1.6; margin: 0 0 18px; max-width: 780px; }
+.strategy-byline { font-size: .95rem; color: #505767; }
+.strategy-detail-layout { display: grid; grid-template-columns: minmax(260px,.85fr) minmax(0,1.4fr); gap: clamp(32px,5vw,76px); align-items: start; }
+.strategy-detail-image { margin: 0; background: #fff; border-radius: 16px; padding: 12px; border: 1px solid rgba(8,35,63,.12); }
+.strategy-detail-image img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.strategy-post-text p, .strategy-post-text li { font-size: 1.1rem; line-height: 1.8; }
+.strategy-post-text p { margin: 0 0 22px; }
+.strategy-post-text ul { padding-left: 24px; margin: 0 0 28px; }
+.strategy-post-text li { padding-left: 4px; margin-bottom: 10px; }
+.strategy-resources { margin: 24px 0 0; padding: 24px; background: #fff; border-left: 5px solid var(--pink); border-radius: 0 14px 14px 0; }
+.strategy-resources h2 { margin: 0 0 16px; font-size: 1.3rem; color: var(--navy); }
+.strategy-resources ul { margin: 0; padding-left: 20px; }
+.strategy-resources li { margin: 12px 0; font-size: 1rem; line-height: 1.6; }
+.strategy-pagination { display: flex; justify-content: space-between; gap: 30px; padding: 28px 0; margin-top: 50px; border-top: 1px solid rgba(8,35,63,.16); font-size: 1rem; line-height: 1.5; }
+.strategy-pagination a { max-width: 46%; }
+.strategy-all { margin-top: 8px; }
+@media(max-width: 1100px) { .teacher-strategy-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 760px) { .strategy-detail-layout { grid-template-columns: 1fr; } .strategy-visual-column { max-width: 520px; margin: 0 auto; width: 100%; } .strategy-detail-header { margin-bottom: 28px; } .strategy-pagination { flex-direction: column; } .strategy-pagination a { max-width: 100%; } }
+@media(max-width: 560px) { .teacher-strategy-grid { grid-template-columns: 1fr; max-width: 440px; } .teacher-strategies { padding-bottom: 54px; } .strategy-image { height: 300px; } .strategy-image img { max-height: 276px; } .strategy-card-copy { padding: 24px; } }
+@media(prefers-reduced-motion: reduce) { .strategy-card { transition: none; } .strategy-card:hover { transform: none; } }
