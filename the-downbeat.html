@@ -12,6 +12,22 @@
   />
 
   <link rel="stylesheet" href="style.css?v=20260827-2" />
+
+  <style>
+    /* Summary-slide styling, adapted for readable, reusable web cards. */
+    .downbeat-recap-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .downbeat-recap-card { background: var(--cream); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(8,35,63,.10); display: flex; flex-direction: column; }
+    .recap-title-panel { background: var(--navy); color: var(--cream); padding: 28px; }
+    .recap-session { display: inline-block; margin: 0 0 16px; padding: 7px 14px; background: var(--pink); color: var(--navy-dark); font-size: .9rem; font-weight: 800; border-radius: 4px; }
+    .recap-title-panel h3 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--cream); line-height: 1.15; margin: 0 0 16px; }
+    .recap-title-panel > p:last-child { color: var(--cream); font-size: 1rem; line-height: 1.6; margin: 0; }
+    .recap-summary-panel { padding: 28px; display: flex; flex-direction: column; flex: 1; }
+    .recap-summary-panel h4 { font-size: 1.1rem; color: var(--navy); margin: 0 0 14px; }
+    .recap-summary-panel ul { font-size: 1rem; line-height: 1.65; padding-left: 22px; margin: 0 0 22px; }
+    .recap-summary-panel li + li { margin-top: 8px; }
+    .recap-takeaway { margin: auto 0 0; padding: 16px; background: #f2d5df; border-left: 5px solid var(--pink); color: var(--navy); font-weight: 800; font-size: 1rem; line-height: 1.5; }
+    @media (max-width: 700px) { .downbeat-recap-grid { grid-template-columns: 1fr; } .recap-title-panel, .recap-summary-panel { padding: 22px; } }
+  </style>
 </head>
 
 <body>
@@ -36,7 +52,7 @@
           class="downbeat-logo"
         />
 
-        <p class="eyebrow">Second Cohort · Registration Now Open</p>
+        <p class="eyebrow">2027/28 Registration Opens March 2027</p>
 
         <h1>The First Downbeat</h1>
 
@@ -49,17 +65,17 @@
         </p>
 
         <p class="downbeat-description">
-          A year-long mentorship and cohort course for new, early-career, or new-to-beginner-band teachers who want practical support, resources, reassurance, and a plan for the 2026/27 school year. The second cohort begins during the week of September 28.
+          A year-long mentorship and cohort course for new, early-career, or new-to-beginner-band teachers who want practical support, resources, reassurance, and a plan. Registration for the 2027/28 school year opens in March 2027.
         </p>
 
         <div class="buttons">
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfn-L5oYBiiJmC6acVDicCtlMDrV6nBMlKEBfovOpUS1OGtAQ/viewform?usp=header"
+            href="#register"
             class="button primary"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Register Now
+            2027/28 Registration Details
           </a>
 
           <a
@@ -111,6 +127,75 @@
       </div>
     </section>
 
+    <section id="recaps" class="downbeat-section downbeat-recaps" aria-labelledby="recap-heading">
+      <p class="eyebrow centered">Previously in The First Downbeat…</p>
+      <h2 id="recap-heading">A look at what we’ve covered.</h2>
+      <p class="downbeat-intro">A selection of practical conversations, tools, and systems we’ve explored together. The course responds to the needs of the cohort; more recaps will be added as they’re ready.</p>
+      <!-- Reusable recap layout: duplicate one article below after checking the completed session and approved recap. Update its session number, title, summary, topics, and takeaway. Keep private course links and materials out of this public page. -->
+      <div class="downbeat-recap-grid">
+        <article class="downbeat-recap-card" aria-labelledby="recap-1-title">
+          <div class="recap-title-panel">
+            <p class="recap-session">Session 1</p>
+            <h3 id="recap-1-title">Building Your Year-at-a-Glance</h3>
+            <p>A flexible roadmap for the program you actually have.</p>
+          </div>
+          <div class="recap-summary-panel">
+            <h4>What we covered</h4>
+            <ul><li>Map concerts, festivals, assessments, and other milestones.</li><li>Work backwards from major events and plan realistic pacing.</li><li>Connect program priorities and curriculum expectations to the year plan.</li></ul>
+            <p class="recap-takeaway">A year plan is a guide, not a contract.</p>
+          </div>
+        </article>
+        <article class="downbeat-recap-card" aria-labelledby="recap-2-title">
+          <div class="recap-title-panel">
+            <p class="recap-session">Session 2</p>
+            <h3 id="recap-2-title">Building Routines and Resilience</h3>
+            <p>Think through what rehearsals should look, feel, and sound like.</p>
+          </div>
+          <div class="recap-summary-panel">
+            <h4>What we covered</h4>
+            <ul><li>Create clear entry, attendance, setup, and cleanup routines.</li><li>Make supplies, music, expectations, and the rehearsal plan easy to find.</li><li>Build independence, teach warm-up routines, and normalize mistakes.</li></ul>
+            <p class="recap-takeaway">If it happens every rehearsal, it deserves a routine.</p>
+          </div>
+        </article>
+        <article class="downbeat-recap-card" aria-labelledby="recap-3-title">
+          <div class="recap-title-panel">
+            <p class="recap-session">Session 3</p>
+            <h3 id="recap-3-title">Repertoire, Method Books, and Resources</h3>
+            <p>Choose resources intentionally and make the music accessible.</p>
+          </div>
+          <div class="recap-summary-panel">
+            <h4>What we covered</h4>
+            <ul><li>Explore method-book sequencing and where to supplement.</li><li>Unpack repertoire difficulty and choose music for your students.</li><li>Adapt parts, simplify notation, and create learning sheets.</li></ul>
+            <p class="recap-takeaway">Use the method book as a tool within a larger plan.</p>
+          </div>
+        </article>
+        <article class="downbeat-recap-card" aria-labelledby="recap-4-title">
+          <div class="recap-title-panel">
+            <p class="recap-session">Session 4</p>
+            <h3 id="recap-4-title">Starting Our Year Together</h3>
+            <p>Make the first few weeks manageable for students and teachers.</p>
+          </div>
+          <div class="recap-summary-panel">
+            <h4>What we covered</h4>
+            <ul><li>Plan first-class routines and early assessments.</li><li>Organize libraries, handouts, and binders.</li><li>Prepare family communication, the first parent meeting, professional growth plans, and year plans.</li></ul>
+            <p class="recap-takeaway">Clear routines. Confident starts.</p>
+          </div>
+        </article>
+        <article class="downbeat-recap-card" aria-labelledby="recap-adjudication-title">
+          <div class="recap-title-panel">
+            <p class="recap-session">From a live session</p>
+            <h3 id="recap-adjudication-title">Putting On Our Adjudicator Hats</h3>
+            <p>Listen critically, celebrate strengths, and plan the next step.</p>
+          </div>
+          <div class="recap-summary-panel">
+            <h4>What we covered</h4>
+            <ul><li>Listen for tone, intonation, balance, blend, rhythm, and articulation.</li><li>Explore breathing together as an ensemble, including percussionists.</li><li>Identify strengths and areas for growth, then connect what we hear to our own rehearsals.</li></ul>
+            <p class="recap-takeaway">Build on what students are already doing well.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="downbeat-video-section">
       <p class="eyebrow centered">Want to know more?</p>
 
@@ -134,12 +219,12 @@
     </section>
 
     <section id="pricing" class="pricing-section">
-      <p class="eyebrow centered">Founding Year Pricing</p>
+      <p class="eyebrow centered">2026/27 Founding-Year Pricing · For Reference</p>
 
       <h2>Choose the level of support that fits.</h2>
 
       <p class="downbeat-intro">
-        Registration for the second cohort is open through September 20, 2026, and the cohort begins during the week of September 28. Standard founding-year pricing applies; there is no early-bird discount. Additional spring sessions may be added based on the needs of the group, but pricing will not increase.
+        Registration for 2027/28 opens in March 2027. The prices below are the 2026/27 founding-year prices, shown for reference. Pricing and support availability for 2027/28 will be confirmed when registration opens.
       </p>
 
       <div class="pricing-grid">
@@ -159,12 +244,12 @@
           </p>
 
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfn-L5oYBiiJmC6acVDicCtlMDrV6nBMlKEBfovOpUS1OGtAQ/viewform?usp=header"
+            href="mailto:neurospicymusicteacher@gmail.com?subject=First%20Downbeat%202027%2F28%20Enquiry"
             class="button primary"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Register for Ensemble Access
+            Ask About Ensemble Access
           </a>
         </article>
 
@@ -180,7 +265,7 @@
           </p>
 
           <p class="limited-note">
-            Limited to 4 teachers for 2026/27.
+            2026/27 founding-year capacity: 4 teachers. 2027/28 availability to be confirmed.
           </p>
 
           <p>
@@ -188,12 +273,12 @@
           </p>
 
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfn-L5oYBiiJmC6acVDicCtlMDrV6nBMlKEBfovOpUS1OGtAQ/viewform?usp=header"
+            href="mailto:neurospicymusicteacher@gmail.com?subject=First%20Downbeat%202027%2F28%20Enquiry"
             class="button primary"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Apply for First Chair
+            Ask About First Chair
           </a>
         </article>
       </div>
@@ -235,7 +320,7 @@
                 <h4>What is included?</h4>
 
                 <ul>
-                  <li>Live Thursday evening group classes</li>
+                  <li>Live group classes</li>
                   <li>Recordings of every group class</li>
                   <li>Course resources, templates, checklists, and planning tools</li>
                   <li>Discussion, guided practice, examples, and question time</li>
@@ -288,7 +373,7 @@
                 </p>
 
                 <p class="limited-note">
-                  Limited to 4 teachers for 2026/27.
+                  2026/27 founding-year capacity: 4 teachers. 2027/28 availability to be confirmed.
                 </p>
 
                 <ul>
@@ -339,109 +424,6 @@
         <details class="downbeat-details">
           <summary>
             <div>
-              <h3>What will we cover?</h3>
-              <p>
-                View the 17 course topics covered across the year.
-              </p>
-            </div>
-
-            <span class="downbeat-toggle">Click for topics ✨</span>
-          </summary>
-
-          <div class="downbeat-details-content">
-            <p class="downbeat-intro">
-              The First Downbeat follows the school year from setup and first sounds through concerts, assessment, diverse learners, instrument care, events, advocacy, and planning forward.
-            </p>
-
-            <div class="topics-grid">
-              <article><strong>1.</strong> Setting Up Your Program</article>
-              <article><strong>2.</strong> Systems and Procedures</article>
-              <article><strong>3.</strong> Instrument Petting Zoo</article>
-              <article><strong>4.</strong> Assigning Instruments</article>
-              <article><strong>5.</strong> Band Bootcamp</article>
-              <article><strong>6.</strong> First Sounds Bootcamp</article>
-              <article><strong>7.</strong> Squeak and Squawk</article>
-              <article><strong>8.</strong> Building Capacity</article>
-              <article><strong>9.</strong> Repertoire, Method Books, and Warm-Ups</article>
-              <article><strong>10.</strong> Rehearsal Skills and Conducting</article>
-              <article><strong>11.</strong> Concert Preparation</article>
-              <article><strong>12.</strong> Assessment in Beginner Band</article>
-              <article><strong>13.</strong> Supporting Diverse Learners</article>
-              <article><strong>14.</strong> Instrument Repair and Maintenance</article>
-              <article><strong>15.</strong> Squeaks, Squawks, and Sound Problems</article>
-              <article><strong>16.</strong> Events, Festivals, Travel, and Fundraising</article>
-              <article><strong>17.</strong> Advocacy and Communication</article>
-            </div>
-          </div>
-        </details>
-
-        <details class="downbeat-details">
-          <summary>
-            <div>
-              <h3>Current session plan</h3>
-              <p>
-                See what the first four sessions will cover, with more added as the cohort progresses.
-              </p>
-            </div>
-
-            <span class="downbeat-toggle">Click for session plans ✨</span>
-          </summary>
-
-          <div class="downbeat-details-content">
-            <div class="course-flex-note">
-              <h4>A responsive course plan</h4>
-              <p>
-                Each lesson is shaped by the needs, questions, and immediate priorities of the participants. The order or emphasis may change as the school year unfolds. That is why the detailed list is being published gradually: the plan below will be updated as we work through the course, while the full running list of planned topics remains available on this page.
-              </p>
-            </div>
-
-            <div class="session-plan-grid">
-              <article class="session-plan-card">
-                <span class="session-number">Session 1</span>
-                <h4>Building Your Year-at-a-Glance</h4>
-                <p>
-                  Map the school year, identify known concerts, festivals, assessments, trips, and other milestones, consider pacing and program goals, and build a flexible roadmap that can guide decisions without becoming a rigid contract.
-                </p>
-              </article>
-
-              <article class="session-plan-card">
-                <span class="session-number">Session 2</span>
-                <h4>Building Routines and Resilience</h4>
-                <p>
-                  Define what rehearsals should look, feel, and sound like, then design clear entry, attendance, setup, visual-plan, storage, help, and productive-waiting routines that support regulation, independence, and resilience.
-                </p>
-              </article>
-
-              <article class="session-plan-card">
-                <span class="session-number">Session 3</span>
-                <h4>Repertoire, Method Books, and Resources</h4>
-                <p>
-                  Examine method-book sequencing, understand what makes concert repertoire difficult, choose materials intentionally, review needed supplies, and explore accessible adaptations including alternate parts, clearer notation, and learning sheets.
-                </p>
-              </article>
-
-              <article class="session-plan-card">
-                <span class="session-number">Session 4</span>
-                <h4>Planning Your First Few Classes</h4>
-                <p>
-                  Turn the year plan, routines, and selected resources into a practical opening sequence. Plan expectations and family communication, resource distribution, warm-ups, method-book and repertoire use, measures of success, continuity notes, and any materials still needed.
-                </p>
-              </article>
-
-              <article class="session-plan-card session-plan-coming">
-                <span class="session-number">More coming soon</span>
-                <h4>The plan will grow with the cohort.</h4>
-                <p>
-                  New session details will be added here as participants move through the school year and the course responds to what they need next.
-                </p>
-              </article>
-            </div>
-          </div>
-        </details>
-
-        <details class="downbeat-details">
-          <summary>
-            <div>
               <h3>How does registration work?</h3>
               <p>
                 Review registration, payment, invoices, receipts, and First Chair availability.
@@ -453,7 +435,7 @@
 
           <div class="downbeat-details-content">
             <p>
-              To join the second cohort, complete the online registration/application form by September 20, 2026. The cohort begins during the week of September 28. First Chair Mentorship is limited to 4 teachers, so that tier may involve a short application or confirmation step before your space is held.
+              Registration for the 2027/28 school year opens in March 2027. Return then to register or apply for mentorship. Pricing, cohort dates, and First Chair availability will be confirmed when registration opens. You can email Sarah with questions in the meantime.
             </p>
 
             <p>
@@ -471,20 +453,20 @@
     <section id="register" class="registration-section">
       <p class="eyebrow centered">Ready to Join?</p>
 
-      <h2>Join the second 2026/27 cohort.</h2>
+      <h2>2027/28 registration opens March 2027.</h2>
 
       <p class="downbeat-intro">
-        Register by September 20, 2026. The new cohort begins during the week of September 28, with standard founding-year pricing and no early-bird discount. If you have questions before registering, you can email Sarah directly.
+        Registration for the 2027/28 school year is not open yet. Come back in March 2027 to join the next cohort. You can preview the existing registration form or email Sarah with questions while you plan ahead.
       </p>
 
       <div class="buttons">
         <a
-          href="https://docs.google.com/forms/d/e/1FAIpQLSfn-L5oYBiiJmC6acVDicCtlMDrV6nBMlKEBfovOpUS1OGtAQ/viewform?usp=header"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfn-L5oYBiiJmC6acVDicCtlMDrV6nBMlKEBfovOpUS1OGtAQ/viewform?usp=sharing"
           class="button primary"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Complete Registration Form
+          Preview Registration Form
         </a>
 
         <a
@@ -520,3 +502,4 @@
   </footer>
 </body>
 </html>
+
