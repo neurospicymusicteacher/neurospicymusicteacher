@@ -21,6 +21,16 @@
       #sessions .session-card summary { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
       #sessions .session-toggle { justify-self: start; }
     }
+    main :is(h1,h2,h3,h4,p,.button,.session-toggle) { overflow-wrap:anywhere; }
+    main :is(h1,h2,h3,h4) { line-height:1.25; margin-block:0 .8rem; text-wrap:balance; }
+    main .speaking-contact h2 { margin:0 auto 1rem; text-align:center; }
+    main .speaking-contact p { margin:0 auto 1.5rem; line-height:1.65; }
+    main .eyebrow, main .speaking-contact .eyebrow { margin-block:0 1rem; line-height:1.5; }
+    main .speaking-hero-content, main summary > div { min-width:0; }
+    main .button, main .session-toggle { white-space:normal; max-width:100%; box-sizing:border-box; line-height:1.45; }
+    #sessions .session-card p { margin-block:0; line-height:1.65; }
+    #sessions .session-details > * { margin-block:1rem 0; }
+    #sessions .session-details p { margin-top:1rem; }
   </style>
 <style>.site-header nav {flex-wrap:wrap; row-gap:.8rem} .site-header nav a {line-height:1.4}</style>
 </head>
@@ -189,6 +199,20 @@
           <div class="session-details">
             <p>Sarah shows how to modify notation and make learning materials more accessible so students can participate meaningfully in the ensemble while working toward the same musical goals.</p>
             <a href="mailto:neurospicymusicteacher@gmail.com?subject=Speaking%20Inquiry%20-%20All%20Brains%20Belong%20in%20Music" class="button primary small-button">Email Sarah About This Session</a>
+          </div>
+        </details>
+
+        <details class="session-card" id="all-brains-and-bodies-belong-in-music">
+          <summary>
+            <div>
+              <h3>All Brains and Bodies Belong in Music</h3>
+              <p>Explore instrument choice and adaptive equipment with each student’s sensory and physical needs in mind.</p>
+            </div>
+            <span class="session-toggle">Click for more ✨</span>
+          </summary>
+          <div class="session-details">
+            <p>Sarah looks at what it takes to hold an instrument, reach the keys, manage the sound and follow a part at the same time. Learn how to involve students in instrument trials and adjust equipment so they have a say in what they play.</p>
+            <a href="mailto:neurospicymusicteacher@gmail.com?subject=Speaking%20Inquiry%20-%20All%20Brains%20and%20Bodies%20Belong%20in%20Music" class="button primary small-button">Email Sarah About This Session</a>
           </div>
         </details>
       </div>
