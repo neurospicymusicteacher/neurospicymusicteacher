@@ -95,7 +95,7 @@
       <h2>More Presentations for Music Educators</h2>
 
       <p class="sessions-intro">
-        Alongside Before the Bell, these two presentations offer focused support for beginner band teaching. Book them for music education classes, conference breakouts, professional learning days, school divisions, or smaller workshops.
+        Alongside Before the Bell, these presentations explore beginner band teaching and the experiences of neurodivergent music educators. Book them for music education classes, conference breakouts, professional learning days, school divisions, or smaller workshops.
       </p>
 
       <div class="session-list">
@@ -185,6 +185,20 @@
             </a>
           </div>
         </details>
+
+        <details class="session-card" id="embracing-the-chaos">
+          <summary>
+            <div>
+              <h3>Embracing the Chaos</h3>
+              <p>Explore what helps neurodivergent music educators thrive in a busy music room.</p>
+            </div>
+            <span class="session-toggle">Click for more ✨</span>
+          </summary>
+          <div class="session-details">
+            <p>Drawing on lived experience, Sarah explores sensory demands, transitions and sustainable classroom routines.</p>
+            <a href="mailto:neurospicymusicteacher@gmail.com?subject=Speaking%20Inquiry%20-%20Embracing%20the%20Chaos" class="button primary small-button">Email Sarah About This Session</a>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -249,5 +263,16 @@
       <a href="mailto:neurospicymusicteacher@gmail.com">Email</a>
     </div>
   </footer>
+  <script>
+    function openChaosSession() {
+      if (location.hash === '#embracing-the-chaos') {
+        const session = document.getElementById('embracing-the-chaos');
+        session.open = true;
+        session.scrollIntoView({block: 'center'});
+      }
+    }
+    window.addEventListener('hashchange', openChaosSession);
+    openChaosSession();
+  </script>
 </body>
 </html>
