@@ -12,6 +12,16 @@
   />
 
   <link rel="stylesheet" href="style.css" />
+  <style>
+    #sessions > h2 { text-align: center; line-height: 1.18; overflow-wrap: anywhere; }
+    #sessions > .sessions-intro { margin: 1rem auto 2rem; }
+    #sessions .session-card h3 { line-height: 1.25; margin-bottom: .65rem; }
+    #sessions .session-details a { white-space: normal; overflow-wrap: anywhere; max-width: 100%; box-sizing: border-box; }
+    @media (max-width: 640px) {
+      #sessions .session-card summary { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+      #sessions .session-toggle { justify-self: start; }
+    }
+  </style>
 </head>
 
 <body>
@@ -199,6 +209,20 @@
             <a href="mailto:neurospicymusicteacher@gmail.com?subject=Speaking%20Inquiry%20-%20Embracing%20the%20Chaos" class="button primary small-button">Email Sarah About This Session</a>
           </div>
         </details>
+
+        <details class="session-card" id="all-brains-belong-in-music">
+          <summary>
+            <div>
+              <h3>All Brains Belong in Music</h3>
+              <p>Adapt musical parts and learning sheets so students can build music literacy while playing with the ensemble.</p>
+            </div>
+            <span class="session-toggle">Click for more ✨</span>
+          </summary>
+          <div class="session-details">
+            <p>Sarah shows how to modify notation and make learning materials more accessible so students can participate meaningfully in the ensemble while working toward the same musical goals.</p>
+            <a href="mailto:neurospicymusicteacher@gmail.com?subject=Speaking%20Inquiry%20-%20All%20Brains%20Belong%20in%20Music" class="button primary small-button">Email Sarah About This Session</a>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -264,15 +288,15 @@
     </div>
   </footer>
   <script>
-    function openChaosSession() {
-      if (location.hash === '#embracing-the-chaos') {
-        const session = document.getElementById('embracing-the-chaos');
+    function openLinkedSession() {
+      const session = document.getElementById(location.hash.slice(1));
+      if (session && session.matches('details.session-card')) {
         session.open = true;
         session.scrollIntoView({block: 'center'});
       }
     }
-    window.addEventListener('hashchange', openChaosSession);
-    openChaosSession();
+    window.addEventListener('hashchange', openLinkedSession);
+    openLinkedSession();
   </script>
 </body>
 </html>
